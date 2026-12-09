@@ -7,24 +7,6 @@
 <meta name="description" content="Portfolio de Fatoumata Diakite, étudiante en BTS SIO option SLAM : réalisations, compétences et veille technologique.">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
-<style>
-/* ===== Fiche de synthèse : grande fenêtre ===== */
-#syn{width:min(1000px,94vw);height:94vh;max-width:none;max-height:none;margin:auto;padding:0;border:0;border-radius:16px;overflow:hidden;
-  background:#fff;color:#1a1a1a;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-[data-theme="dark"] #syn{background:#1c1c1f;color:#eee}
-#syn::backdrop{background:rgba(12,12,16,.72);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-#syn[open]{display:flex;flex-direction:column;animation:syn-in .28s ease}
-@keyframes syn-in{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
-.syn-bar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:12px 14px 12px 20px;border-bottom:1px solid rgba(127,127,127,.22)}
-.syn-bar p{display:flex;align-items:center;gap:10px;margin:0 auto 0 0;font-weight:600}
-.syn-bar p i{font-style:normal;padding:2px 8px;border-radius:999px;background:#c0392b;color:#fff;font-size:.68rem;letter-spacing:.08em}
-.syn-bar a,.syn-bar button{font:inherit;font-size:.85rem;color:inherit;background:transparent;border:1px solid rgba(127,127,127,.35);border-radius:999px;padding:7px 15px;cursor:pointer;text-decoration:none;transition:background .2s}
-.syn-bar a:hover,.syn-bar button:hover{background:rgba(127,127,127,.14)}
-.syn-bar .syn-close{width:36px;height:36px;padding:0;font-size:1.1rem;line-height:1}
-.syn-bar form{margin:0}
-#syn-frame{flex:1;width:100%;border:0;background:#525659}
-@media (max-width:640px){.syn-bar .syn-hide{display:none}}
-</style>
 <script>
   document.documentElement.className = 'js';
   try {
@@ -72,7 +54,7 @@
       <div class="cta">
         <a class="btn" href="#realisations">Voir mes réalisations</a>
         <a class="btn ghost" href="assets/documents/cv.pdf" download>Télécharger mon CV</a>
-        <a class="btn ghost" href="assets/documents/FICHE.pdf" target="_blank" rel="noopener noreferrer" data-synthese>voir ma fiche de synthèse </a>
+        <a class="btn ghost" href="assets/documents/FICHE.pdf" target="_blank" rel="noopener noreferrer">voir ma fiche de synthèse </a>
       </div>
     </div>
     <aside class="idcard" aria-label="Informations générales">
@@ -104,8 +86,8 @@
       <li><span class="p-date">2022 — 2023</span><div class="p-body"><h3>Baccalauréat général</h3></div></li>
       <li><span class="p-date">2023 — 2025</span><div class="p-body"><h3>BTS Comptabilité et gestion</h3></div></li>
       <li class="p-now"><span class="p-date">2025 — 2027</span><div class="p-body"><h3>BTS SIO option SLAM</h3><p>Services informatiques aux organisations</p><span class="p-tag">En cours</span></div></li>
-      <li class="p-stage"><span class="p-date">Juin — juillet 2026</span><div class="p-body"><h3>Développeuse junior</h3><span class="p-tag">Doucsoft tech</span></div></li>
-      <li class="p-stage"><span class="p-date">Novembre 2026 — Décembre 2026</span><div class="p-body"><h3>Développeuse web</h3><span class="p-tag">FoodMoov</span></div></li>
+      <li class="p-stage"><span class="p-date">Juin — juillet 2026</span><div class="p-body"><h3>Développeuse junior</h3><span class="p-tag">Stage</span></div></li>
+      <li class="p-stage"><span class="p-date">Novembre 2026 — Décembre 2026</span><div class="p-body"><h3>Développeuse web</h3><span class="p-tag">Stage</span></div></li>
       <li class="p-next"><span class="p-date">Après 2027</span><div class="p-body"><h3>Poursuite d'études</h3><p>En cours de réflexion : licence en informatique, licence en sciences des données, cybersécurité ou BUT informatique</p><span class="p-tag">À venir</span></div></li>
     </ol>
   </div>
@@ -300,9 +282,11 @@
       <p class="f-sub">Site de mise en relation entre les réparateurs de vélos et les clients</p></div></header>
 
     <!-- 4 images : pour en changer une, modifie le nom du fichier dans src, puis adapte alt et légende -->
-<div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;width:100%;max-width:none">      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/fairpair-2.webp" alt="Espace client Fair'pair : liste des réservations avec statut et bouton de paiement" width="1400" height="657" loading="lazy"><figcaption>Espace client : suivi des réservations (en cours et archives), avec leur statut et le paiement.</figcaption></figure>
-      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/fairpair-3.webp" alt="Espace réparateur Fair'pair : formulaire d'ajout d'un service de réparation" width="1400" height="654" loading="lazy"><figcaption>Espace réparateur : formulaire d'ajout d'un service (titre, tarif, durée, description).</figcaption></figure>
-      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/fairpair-4.webp" alt="Espace réparateur Fair'pair : demandes de réservation en cours" width="1400" height="656" loading="lazy"><figcaption>Espace réparateur : demandes de réservation en cours, avec le bouton « Terminer la réparation ».</figcaption></figure>
+    <div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:640px">
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fairpair-1.webp" alt="Espace client Fair'pair : recherche de services avec carte et résultats" width="1400" height="656" loading="lazy"><figcaption>Espace client : recherche d'un service par titre et par ville, avec la carte et la liste des services trouvés.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fairpair-2.webp" alt="Espace client Fair'pair : liste des réservations avec statut et bouton de paiement" width="1400" height="657" loading="lazy"><figcaption>Espace client : suivi des réservations (en cours et archives), avec leur statut et le paiement.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fairpair-3.webp" alt="Espace réparateur Fair'pair : formulaire d'ajout d'un service de réparation" width="1400" height="654" loading="lazy"><figcaption>Espace réparateur : formulaire d'ajout d'un service (titre, tarif, durée, description).</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fairpair-4.webp" alt="Espace réparateur Fair'pair : demandes de réservation en cours" width="1400" height="656" loading="lazy"><figcaption>Espace réparateur : demandes de réservation en cours, avec le bouton « Terminer la réparation ».</figcaption></figure>
     </div>
 
     <div class="f-grid">
@@ -337,9 +321,11 @@
       <p class="f-sub">Site de gestion d'un atelier de couture</p></div></header>
 
     <!-- 4 images : pour en changer une, modifie le nom du fichier dans src, puis adapte alt et légende -->
-<div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;width:100%;max-width:none">      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/fmcouture-2.webp" alt="FM Couture : tableau de bord de l'atelier" width="1400" height="670" loading="lazy"><figcaption>Tableau de bord : clients, commandes, mesures, chiffre d'affaires et statistiques de l'atelier.</figcaption></figure>
-      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/fmcouture-3.webp" alt="FM Couture : liste des employés" width="1400" height="666" loading="lazy"><figcaption>Gestion des employés : liste, ajout d'un employé et export PDF.</figcaption></figure>
-      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/fmcouture-4.webp" alt="FM Couture : liste des achats" width="1400" height="663" loading="lazy"><figcaption>Liste des achats : article, quantité, prix, fournisseur et date.</figcaption></figure>
+    <div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:640px">
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fmcouture-1.webp" alt="FM Couture : page de connexion" width="1400" height="660" loading="lazy"><figcaption>Page de connexion de l'application de gestion d'atelier.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fmcouture-2.webp" alt="FM Couture : tableau de bord de l'atelier" width="1400" height="670" loading="lazy"><figcaption>Tableau de bord : clients, commandes, mesures, chiffre d'affaires et statistiques de l'atelier.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fmcouture-3.webp" alt="FM Couture : liste des employés" width="1400" height="666" loading="lazy"><figcaption>Gestion des employés : liste, ajout d'un employé et export PDF.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fmcouture-4.webp" alt="FM Couture : liste des achats" width="1400" height="663" loading="lazy"><figcaption>Liste des achats : article, quantité, prix, fournisseur et date.</figcaption></figure>
     </div>
 
     <div class="f-grid">
@@ -368,16 +354,18 @@
   </article>
 
   <!-- ---------- R03 : Multistreaming ---------- -->
-<div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;width:100%;max-width:none">    <header class="f-head"><span class="f-num" aria-hidden="true">03</span>
+  <article class="fiche" id="fiche-r03" data-num="R03" data-title="Multistreaming" data-skills="C1 C2 C3">
+    <header class="f-head"><span class="f-num" aria-hidden="true">03</span>
       <div><p class="kicker">R03 · Application web · En cours · <span class="ph">[période]</span> · <span class="ph">[école / stage]</span> · En binôme</p>
       <h2 tabindex="-1">Multistreaming</h2>
       <p class="f-sub">Site de multistreaming : publication et live</p></div></header>
 
     <!-- 4 images : pour en changer une, modifie le nom du fichier dans src, puis adapte alt et légende -->
-<div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px">      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/multistreaming-1.webp" alt="Multistreaming : comptes de réseaux sociaux connectés" width="1400" height="593" loading="lazy"><figcaption>Mes réseaux sociaux : comptes connectés (LinkedIn, Twitch, YouTube, TikTok).</figcaption></figure>
-      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/multistreaming-2.webp" alt="Multistreaming : formulaire de création d'une publication" width="1228" height="781" loading="lazy"><figcaption>Création d'une publication : photo ou vidéo, description et hashtags.</figcaption></figure>
-      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/multistreaming-3.webp" alt="Multistreaming : choix des comptes et du moment de publication" width="1400" height="609" loading="lazy"><figcaption>Choix des comptes de publication et du moment de la publication.</figcaption></figure>
-      <figure style="margin:0"><img style="display:block;width:100%;height:auto;cursor:zoom-in" src="assets/images/multistreaming-4.webp" alt="Multistreaming : autorisations d'envoi et enregistrement" width="1400" height="583" loading="lazy"><figcaption>Autorisations d'envoi par plateforme et enregistrement de la publication.</figcaption></figure>
+    <div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:640px">
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/multistreaming-1.webp" alt="Multistreaming : comptes de réseaux sociaux connectés" width="1400" height="593" loading="lazy"><figcaption>Mes réseaux sociaux : comptes connectés (LinkedIn, Twitch, YouTube, TikTok).</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/multistreaming-2.webp" alt="Multistreaming : formulaire de création d'une publication" width="1228" height="781" loading="lazy"><figcaption>Création d'une publication : photo ou vidéo, description et hashtags.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/multistreaming-3.webp" alt="Multistreaming : choix des comptes et du moment de publication" width="1400" height="609" loading="lazy"><figcaption>Choix des comptes de publication et du moment de la publication.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/multistreaming-4.webp" alt="Multistreaming : autorisations d'envoi et enregistrement" width="1400" height="583" loading="lazy"><figcaption>Autorisations d'envoi par plateforme et enregistrement de la publication.</figcaption></figure>
     </div>
 
     <div class="f-grid">
@@ -417,16 +405,6 @@
     <button type="button" id="lb-next" aria-label="Image suivante">→</button>
     <form method="dialog"><button aria-label="Fermer">Fermer</button></form>
   </div>
-</dialog>
-
-<dialog id="syn" aria-labelledby="syn-title">
-  <div class="syn-bar">
-    <p id="syn-title"><i>PDF</i>Fiche de synthèse</p>
-    <a class="syn-hide" href="assets/documents/FICHE.pdf" target="_blank" rel="noopener noreferrer">Ouvrir dans un onglet</a>
-    <a href="assets/documents/FICHE.pdf" download>Télécharger</a>
-    <form method="dialog"><button class="syn-close" aria-label="Fermer la fiche de synthèse">✕</button></form>
-  </div>
-  <iframe id="syn-frame" title="Fiche de synthèse (PDF)" data-src="assets/documents/FICHE.pdf#view=FitH"></iframe>
 </dialog>
 
 <script src="js/script.js"></script>
