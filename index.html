@@ -7,6 +7,23 @@
 <meta name="description" content="Portfolio de Fatoumata Diakite, étudiante en BTS SIO option SLAM : réalisations, compétences et veille technologique.">
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
+<style>
+/* ===== Fiche de synthèse : aperçu cliquable + grande fenêtre ===== */
+.syn-prev{position:relative;margin:16px 0 0}
+.syn-prev iframe{display:block;width:100%;aspect-ratio:1/1.414;border:1px solid rgba(127,127,127,.35);border-radius:10px;background:#fff;pointer-events:none}
+.syn-hit{position:absolute;inset:0 0 auto 0;width:100%;aspect-ratio:1/1.414;border:0;border-radius:10px;background:transparent;cursor:zoom-in;transition:box-shadow .2s}
+.syn-hit:hover,.syn-hit:focus-visible{box-shadow:0 0 0 3px rgba(127,127,127,.6),0 10px 26px rgba(0,0,0,.18)}
+.syn-prev figcaption{margin-top:8px;font-size:.85rem}
+#syn{width:min(1100px,96vw);height:94vh;max-width:none;max-height:none;padding:0;border:0;border-radius:12px;overflow:hidden;background:#fff;color:#1a1a1a}
+[data-theme="dark"] #syn{background:#1c1c1f;color:#eee}
+#syn::backdrop{background:rgba(0,0,0,.75)}
+#syn[open]{display:flex;flex-direction:column}
+.syn-bar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid rgba(127,127,127,.3)}
+.syn-bar p{margin:0 auto 0 0;font-weight:600}
+.syn-bar a,.syn-bar button{font:inherit;font-size:.9rem;color:inherit;background:none;border:1px solid rgba(127,127,127,.45);border-radius:999px;padding:6px 14px;cursor:pointer;text-decoration:none}
+.syn-bar form{margin:0}
+#syn-frame{flex:1;width:100%;border:0;background:#525659}
+</style>
 <script>
   document.documentElement.className = 'js';
   try {
@@ -54,7 +71,6 @@
       <div class="cta">
         <a class="btn" href="#realisations">Voir mes réalisations</a>
         <a class="btn ghost" href="assets/documents/cv.pdf" download>Télécharger mon CV</a>
-        <a class="btn ghost" href="assets/documents/FICHE.pdf" target="_blank" rel="noopener noreferrer">Télécharger ma fiche de réalisation</a>
       </div>
     </div>
     <aside class="idcard" aria-label="Informations générales">
@@ -63,6 +79,12 @@
         <div><dt>Formation</dt><dd>BTS SIO · option SLAM</dd></div>
         <div><dt>Établissement</dt><dd>Ingetis, Paris</dd></div>
       </dl>
+      <!-- Fiche de synthèse affichée directement ; un clic l'agrandit -->
+      <figure class="syn-prev">
+        <iframe src="assets/documents/FICHE.pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0&amp;view=FitH" title="Aperçu de la fiche de synthèse" tabindex="-1" loading="lazy"></iframe>
+        <button type="button" class="syn-hit" data-synthese aria-label="Agrandir la fiche de synthèse"></button>
+        <figcaption>Fiche de synthèse · cliquer pour agrandir</figcaption>
+      </figure>
     </aside>
   </div>
   <div class="wrap">
@@ -253,7 +275,6 @@
       <li><a href="https://github.com/" rel="noopener">GitHub</a></li>
       <li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a></li>
       <li><a href="assets/documents/cv.pdf" download>Télécharger mon CV</a></li>
-      <li><a href="assets/documents/FICHE.pdf" download>Télécharger ma fiche de réalisation</a></li>
     </ul>
   </div>
 </section>
@@ -408,6 +429,37 @@
   </div>
 </dialog>
 
+<dialog id="syn" aria-labelledby="syn-title">
+  <div class="syn-bar">
+    <p id="syn-title">Fiche de synthèse</p>
+    <a href="assets/documents/FICHE.pdf" target="_blank" rel="noopener noreferrer">Ouvrir dans un onglet</a>
+    <a href="assets/documents/FICHE.pdf" download>Télécharger</a>
+    <form method="dialog"><button aria-label="Fermer la fiche de synthèse">Fermer</button></form>
+  </div>
+  <iframe id="syn-frame" title="Fiche de synthèse (PDF)" data-src="assets/documents/FICHE.pdf#view=FitH"></iframe>
+</dialog>
+
 <script src="js/script.js"></script>
+<script>
+(function () {
+  var dlg = document.getElementById('syn'), frame = document.getElementById('syn-frame');
+  if (!dlg || typeof dlg.showModal !== 'function') return; // vieux navigateur : le lien ouvre le PDF
+  // Sur téléphone, les PDF s'affichent mal dans une page : on garde l'ouverture normale
+  var small = matchMedia('(max-width: 640px)');
+  document.querySelectorAll('[data-synthese]').forEach(function (el) {
+    el.addEventListener('click', function (e) {
+      if (small.matches) {
+        if (el.tagName === 'BUTTON') window.open('assets/documents/FICHE.pdf', '_blank', 'noopener');
+        return;
+      }
+      e.preventDefault();
+      if (!frame.src) frame.src = frame.dataset.src; // charge le PDF au premier clic seulement
+      dlg.showModal();
+    });
+  });
+  // Clic à côté de la fiche = fermer
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+})();
+</script>
 </body>
 </html>
