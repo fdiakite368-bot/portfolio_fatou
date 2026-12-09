@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fatoumata – Portfolio BTS SIO SLAM</title>
+<meta name="description" content="Portfolio de Fatoumata Diakite, étudiante en BTS SIO option SLAM : réalisations, compétences et veille technologique.">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  document.documentElement.className = 'js';
+  try {
+    var t = localStorage.getItem('fatou-theme');
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.dataset.theme = t;
+  } catch (e) { document.documentElement.dataset.theme = 'light'; }
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<div id="progress" aria-hidden="true"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<!-- ============ EN-TÊTE ============ -->
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#accueil"><span class="mono" aria-hidden="true">F</span>Fatou</a>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#parcours">Parcours</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#veille">Veille</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <button class="theme" id="theme" aria-pressed="false" aria-label="Basculer entre thème clair et thème sombre"><span id="theme-label">Sombre</span></button>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="nav">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ ACCUEIL ============ -->
+<section id="accueil" class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="eyebrow">Portfolio · BTS SIO option SLAM · Session 2027</p>
+      <h1>Diakite <em>Fatoumata Bingui</em></h1>
+      <p class="role">Étudiante en BTS SIO · option SLAM</p>
+      <p class="role-sub">Solutions logicielles et applications métiers</p>
+      <p class="intro">Ce portfolio présente mes réalisations professionnelles, les compétences du référentiel qu'elles mobilisent, mes stages et ma veille technologique, dans le cadre de l'épreuve E5.</p>
+      <div class="cta">
+        <a class="btn" href="#realisations">Voir mes réalisations</a>
+        <a class="btn ghost" href="assets/documents/cv.pdf" download>Télécharger mon CV</a>
+      </div>
+    </div>
+    <aside class="idcard" aria-label="Informations générales">
+      <p class="idcard-title">En bref</p>
+      <dl>
+        <div><dt>Formation</dt><dd>BTS SIO · option SLAM</dd></div>
+        <div><dt>Établissement</dt><dd>Ingetis, Paris</dd></div>
+      </dl>
+    </aside>
+  </div>
+  <div class="wrap">
+    <ul class="stats" aria-label="En un coup d'œil">
+      <li><b id="st-fiches">5</b><span>réalisations présentées</span></li>
+      <li><b><span id="st-comp">0</span><small>/6</small></b><span>compétences justifiées</span></li>
+      <li><b>2027</b><span>session de l'épreuve E5</span></li>
+    </ul>
+  </div>
+</section>
+
+<div class="orn" aria-hidden="true"></div>
+
+<!-- ============ PARCOURS ============ -->
+<section id="parcours" class="sec">
+  <div class="wrap">
+    <p class="eyebrow">02 — Parcours</p>
+    <h2 class="rv">Mon parcours, <em>scolaire et professionnel</em></h2>
+    <ol class="path rv">
+      <li><span class="p-date">2021 — 2022</span><div class="p-body"><h3>Brevet des collèges</h3></div></li>
+      <li><span class="p-date">2022 — 2023</span><div class="p-body"><h3>Baccalauréat général</h3></div></li>
+      <li><span class="p-date">2023 — 2025</span><div class="p-body"><h3>BTS Comptabilité et gestion</h3></div></li>
+      <li class="p-now"><span class="p-date">2025 — 2027</span><div class="p-body"><h3>BTS SIO option SLAM</h3><p>Services informatiques aux organisations</p><span class="p-tag">En cours</span></div></li>
+      <li class="p-stage"><span class="p-date">Juin — juillet 2026</span><div class="p-body"><h3>Développeuse junior</h3><span class="p-tag">Stage</span></div></li>
+      <li class="p-stage"><span class="p-date">Novembre 2026 — Décembre 2026</span><div class="p-body"><h3>Développeuse web</h3><span class="p-tag">Stage</span></div></li>
+      <li class="p-next"><span class="p-date">Après 2027</span><div class="p-body"><h3>Poursuite d'études</h3><p>En cours de réflexion : licence en informatique, licence en sciences des données, cybersécurité ou BUT informatique</p><span class="p-tag">À venir</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ RÉALISATIONS ============ -->
+<section id="realisations" class="sec">
+  <div class="wrap">
+    <p class="eyebrow">03 — Réalisations</p>
+    <h2 class="rv">Trois projets, <em>au cours de ma formation</em></h2>
+    <p class="lead rv">Clique sur un projet pour ouvrir sa fiche. Choisis une compétence pour voir les projets qui la justifient.</p>
+
+    <div class="filter rv" role="group" aria-label="Filtrer par compétence">
+      <button class="chip on" data-skill="all" aria-pressed="true">Toutes</button>
+      <button class="chip" data-skill="C1" aria-pressed="false" title="Gérer le patrimoine informatique">C1</button>
+      <button class="chip" data-skill="C2" aria-pressed="false" title="Répondre aux incidents et aux demandes">C2</button>
+      <button class="chip" data-skill="C3" aria-pressed="false" title="Développer la présence en ligne">C3</button>
+      <button class="chip" data-skill="C4" aria-pressed="false" title="Travailler en mode projet">C4</button>
+      <button class="chip" data-skill="C5" aria-pressed="false" title="Mettre à disposition un service">C5</button>
+      <button class="chip" data-skill="C6" aria-pressed="false" title="Organiser son développement professionnel">C6</button>
+    </div>
+    <p class="filter-note" id="filter-note" aria-live="polite"></p>
+
+    <ul class="cards">
+      <li class="rv"><a class="card" href="#fiche-r01" data-fiche="fiche-r01"><img class="c-img" src="assets/images/fairpair-1.webp" alt="" loading="lazy"><span class="c-num">01</span><span class="c-kind">Application web</span><h3>Fair'pair</h3><p class="c-desc">Site de mise en relation entre les réparateurs de vélos et les clients</p><span class="c-skills"></span><span class="c-go">Ouvrir la fiche →</span></a></li>
+      <li class="rv"><a class="card" href="#fiche-r02" data-fiche="fiche-r02"><img class="c-img" src="assets/images/fmcouture-2.webp" alt="" loading="lazy"><span class="c-num">02</span><span class="c-kind">Application web</span><h3>FM Couture</h3><p class="c-desc">Site de gestion d'un atelier de couture</p><span class="c-skills"></span><span class="c-go">Ouvrir la fiche →</span></a></li>
+      <li class="rv"><a class="card" href="#fiche-r03" data-fiche="fiche-r03"><img class="c-img" src="assets/images/multistreaming-1.webp" alt="" loading="lazy"><span class="c-num">03</span><span class="c-kind">Application web · En cours</span><h3>Multistreaming</h3><p class="c-desc">Site de multistreaming : publication et live</p><span class="c-skills"></span><span class="c-go">Ouvrir la fiche →</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ COMPÉTENCES ============ -->
+<section id="competences" class="sec night">
+  <div class="wrap">
+    <p class="eyebrow">04 — Compétences</p>
+    <h2 class="rv">Ce que j'ai <em>réellement fait</em></h2>
+    <p class="lead rv">Clique sur une compétence pour voir les projets concernés. Pour chacune, les projets qui la mobilisent et ce que j'y ai fait.</p>
+
+    <div class="cov rv">
+      <div class="bar"><i id="cov-bar"></i></div>
+      <p id="cov-txt"></p>
+    </div>
+
+    <div class="comp-wrap rv">
+      <div class="comp-list" role="group" aria-label="Choisir une compétence">
+        <button class="comp-btn" data-skill="C1" data-label="Gérer le patrimoine informatique" aria-pressed="false"><b>C1</b>Gérer le patrimoine informatique</button>
+        <button class="comp-btn" data-skill="C2" data-label="Répondre aux incidents et aux demandes d'assistance et d'évolution" aria-pressed="false"><b>C2</b>Répondre aux incidents et aux demandes d'assistance et d'évolution</button>
+        <button class="comp-btn" data-skill="C3" data-label="Développer la présence en ligne de l'organisation" aria-pressed="false"><b>C3</b>Développer la présence en ligne de l'organisation</button>
+        <button class="comp-btn" data-skill="C4" data-label="Travailler en mode projet" aria-pressed="false"><b>C4</b>Travailler en mode projet</button>
+        <button class="comp-btn" data-skill="C5" data-label="Mettre à disposition des utilisateurs un service informatique" aria-pressed="false"><b>C5</b>Mettre à disposition des utilisateurs un service informatique</button>
+        <button class="comp-btn" data-skill="C6" data-label="Organiser son développement professionnel" aria-pressed="false"><b>C6</b>Organiser son développement professionnel</button>
+      </div>
+      <div class="comp-panel" id="comp-panel" aria-live="polite">
+        <h3 id="cp-title">Choisis une compétence</h3>
+        <p id="cp-hint">Clique sur une compétence pour voir les projets associés et la justification.</p>
+        <ul id="cp-links" class="cp-links"></ul>
+      </div>
+    </div>
+
+    <h3 class="sub rv">Vue d'ensemble</h3>
+    <div class="scroll rv"><table class="matrix" id="matrix"></table></div>
+  </div>
+</section>
+
+<!-- ============ VEILLE ============ -->
+<section id="veille" class="sec" data-source="Veille" data-title="Veille technologique" data-skills="C6">
+  <div class="wrap">
+    <p class="eyebrow">05 — Veille</p>
+    <h2 class="rv">Veille technologique : <em>le jumeau numérique</em></h2>
+    <div class="tabs h rv" data-tabs>
+      <div class="tablist" role="tablist" aria-label="Rubriques de la veille">
+        <button role="tab" id="t-v1" aria-controls="p-v1" aria-selected="true">Thème</button>
+        <button role="tab" id="t-v2" aria-controls="p-v2" aria-selected="false">Sources</button>
+        <button role="tab" id="t-v3" aria-controls="p-v3" aria-selected="false">Synthèse</button>
+        <button role="tab" id="t-v4" aria-controls="p-v4" aria-selected="false">Démonstration</button>
+        <button role="tab" id="t-v5" aria-controls="p-v5" aria-selected="false">Réutilisation</button>
+      </div>
+      <div class="panels">
+
+        <div class="panel" role="tabpanel" id="p-v1" aria-labelledby="t-v1">
+          <h3>Comment reproduire virtuellement un objet ou un système réel grâce au développement informatique ?</h3>
+          <p>Un <strong>jumeau numérique</strong> (<em>digital twin</em>) est une copie virtuelle d'un objet réel, comme une machine, un bâtiment ou un port. Cette copie se met à jour en direct grâce à des capteurs. On peut ainsi l'observer, et tester des scénarios sans toucher à l'objet réel.</p>
+          <p><strong>Un exemple du quotidien :</strong> le suivi d'un colis sur une carte. Le colis envoie sa position, qui est enregistrée puis affichée à l'écran. L'image que tu vois est une copie virtuelle qui suit le réel.</p>
+          <h3>La chaîne technique</h3>
+          <ol class="chain">
+            <li><strong>Capteurs (IoT)</strong> : l'objet réel envoie des mesures.</li>
+            <li><strong>API</strong> : elles transportent ces mesures.</li>
+            <li><strong>Base de données</strong> : elle enregistre l'historique.</li>
+            <li><strong>Modèle 3D</strong> : il affiche l'état de l'objet en direct.</li>
+          </ol>
+          <ul class="stack"><li>IoT</li><li>3D</li><li>API</li><li>Bases de données</li></ul>
+          <h3>Pourquoi ce thème</h3>
+          <p>Ce sont les mêmes briques que dans mes projets (API, bases de données, interfaces web), assemblées avec des capteurs et de la 3D.</p>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-v2" aria-labelledby="t-v2">
+          <div class="scroll"><table class="tbl">
+            <thead><tr><th>Publiée le</th><th>Source</th><th>Type</th><th>Ce que j'en retiens</th><th>Consultée le</th></tr></thead>
+            <tbody>
+              <tr><td>Mars 2025</td><td><a href="https://www.academie-technologies.fr/publications/les-jumeaux-numeriques/" target="_blank" rel="noopener">Académie des technologies, rapport « Les jumeaux numériques »</a></td><td>Rapport institutionnel</td><td>Les jumeaux numériques sont déjà des miroirs de pans entiers de la société : ville intelligente, énergie, aviation, médicaments.</td><td>09/12/2026</td></tr>
+              <tr><td>19/03/2025</td><td><a href="https://digitaltwins.wp.imt.fr/2025/03/19/le-jumeau-numerique-un-pilier-pour-une-industrie-decarbonee-presente-a-global-industrie-2025/" target="_blank" rel="noopener">IMT, chaire Digital Twins for Industrial Systems</a></td><td>Recherche</td><td>Le 13 mars 2025, l'Alliance Industrie du Futur a présenté une brochure sur le jumeau numérique comme outil pour décarboner l'industrie française.</td><td>09/12/2026</td></tr>
+              <tr><td>09/04/2025</td><td><a href="https://www.lemondeinformatique.fr/it-direction/2025-04-09-des-jumeaux-numeriques-pour-reduire-l-empreinte-environnementale" target="_blank" rel="noopener">Le Monde Informatique, « Des jumeaux numériques pour réduire l'empreinte environnementale »</a></td><td>Presse spécialisée</td><td>La ville de Meudon teste dans un jumeau l'effet d'arbres plantés sur les îlots de chaleur, sans refaire toute la place.</td><td>09/12/2026</td></tr>
+              <tr><td>12/06/2025</td><td><a href="https://metropolitics.org/La-fabrique-des-jumeaux-numeriques-urbains-le-cas-de-Dassault-Systemes.html" target="_blank" rel="noopener">Metropolitics, « La fabrique des jumeaux numériques urbains »</a></td><td>Revue de recherche</td><td>Un regard critique : la question de savoir si « Virtual Rennes » était un vrai jumeau numérique est restée controversée.</td><td>09/12/2026</td></tr>
+              <tr><td>Juillet 2025</td><td><a href="https://www.techniques-ingenieur.fr/actualite/dossier/modeliser-le-vivant-promesses-et-limites-des-jumeaux-numeriques/" target="_blank" rel="noopener">Techniques de l'Ingénieur, « Modéliser le vivant : promesses et limites des jumeaux numériques »</a></td><td>Magazine technique</td><td>Le jumeau numérique se généralise dans l'industrie, mais en faire un du vivant est beaucoup plus complexe.</td><td>09/12/2026</td></tr>
+              <tr><td>18/11/2025</td><td><a href="https://www.futura-sciences.com/tech/actualites/semaine-industrie-usines-avancent-deja-jumeau-numerique-devient-arme-strategique-incontournable-127555/" target="_blank" rel="noopener">Futura-Sciences, « Les usines qui avancent déjà »</a></td><td>Presse scientifique</td><td>Chez Renault, le jumeau permet de simuler plus de 90 % des opérations avant leur mise en œuvre réelle.</td><td>09/12/2026</td></tr>
+              <tr><td>25/06/2026</td><td><a href="https://www.actuia.com/actualite/jumeaux-numeriques-quand-les-infrastructures-critiques-se-dotent-dun-systeme-dexploitation/" target="_blank" rel="noopener">ActuIA, « Jumeaux numériques : quand les infrastructures critiques se dotent d'un système d'exploitation »</a></td><td>Presse spécialisée</td><td>En 2026, le jumeau passe de simple réplique à outil d'exploitation. En France, le projet JUNN vise un socle commun pour les jumeaux de territoires.</td><td>09/12/2026</td></tr>
+            </tbody>
+          </table></div>
+          <p class="note">Sources classées de la plus ancienne à la plus récente, pour suivre l'évolution du sujet de 2025 à 2026.</p>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-v3" aria-labelledby="t-v3">
+          <h3>Ma synthèse</h3>
+          <p>Un jumeau numérique reproduit un objet ou un système réel de façon virtuelle, et reste relié à lui en temps réel. Il repose sur des capteurs (IoT), des API, une base de données et une représentation en 3D.</p>
+          <p><strong>Évolution de 2025 à 2026 :</strong> en 2025, mes sources présentent surtout des expérimentations et des usages dans l'industrie et les villes (une usine, une place de Meudon). En 2026, on parle d'en faire un outil d'exploitation, par exemple pour un port ou des infrastructures, avec le projet français JUNN pour les territoires.</p>
+          <p>Ce que j'en retiens : ce qui fait un jumeau, ce n'est pas la 3D, c'est le lien en temps réel avec la réalité. Et plus on lui confie de décisions, plus la question de qui décide devient importante.</p>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-v4" aria-labelledby="t-v4">
+          <h3>Un mini jumeau numérique</h3>
+          <p>Un capteur simulé envoie une température. Elle passe par une API, est enregistrée dans une base de données, puis fait réagir l'objet 3D : il change de couleur et de taille. <strong>Les mesures sont simulées.</strong></p>
+          <div class="twin" id="twin">
+            <div class="twin-flow" aria-hidden="true"><span data-step>Capteur (IoT)</span><i>→</i><span data-step>API</span><i>→</i><span data-step>Base de données</span><i>→</i><span data-step>Modèle 3D</span></div>
+            <div class="twin-body">
+              <div class="twin-3d" role="img" aria-label="Objet 3D virtuel dont la couleur dépend de la température">
+                <div class="cube" id="twin-cube"><div class="face f1"></div><div class="face f2"></div><div class="face f3"></div><div class="face f4"></div><div class="face f5"></div><div class="face f6"></div></div>
+              </div>
+              <div class="twin-data">
+                <p class="twin-temp"><b id="twin-val">22.0</b> °C <small id="twin-state">Normal</small></p>
+                <pre class="twin-json" id="twin-json" aria-label="Message envoyé par l'API"></pre>
+                <table class="twin-log"><thead><tr><th>Heure</th><th>Valeur enregistrée</th></tr></thead><tbody id="twin-rows"></tbody></table>
+              </div>
+            </div>
+            <div class="twin-ctrl">
+              <button type="button" id="twin-heat">Chauffer l'objet réel</button>
+              <button type="button" id="twin-cool">Refroidir</button>
+              <button type="button" id="twin-pause">Pause</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-v5" aria-labelledby="t-v5">
+          <h3>Ce que j'ai appris et comment je le réutilise</h3>
+          <p>Mes projets reposent sur la même chaîne : des données arrivent, sont enregistrées, exposées par une API et affichées. Le jumeau numérique ajoute les capteurs et la 3D.</p>
+          <p>Une piste pour la suite : appliquer cette logique aux mesures de FM Couture, avec un mannequin virtuel du client.</p>
+        </div>
+      </div>
+    </div>
+    <ul class="comps rv" style="max-width:680px;margin-top:26px">
+      <li data-c="C6"><b>C6</b> Organiser son développement professionnel<p>Je mets en œuvre une veille informationnelle sur un sujet technique (sources datées, synthèse, démonstration) et je gère mon identité professionnelle avec ce portfolio.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="sec">
+  <div class="wrap contact">
+    <p class="eyebrow">06 — Contact</p>
+    <h2 class="rv">Parlons-en</h2>
+    <p class="mail rv"><a id="mail" href="mailto:prenom.nom@exemple.fr">prenom.nom@exemple.fr</a></p>
+    <ul class="links rv">
+      <li><button id="copy" type="button">Copier l'adresse</button></li>
+      <li><a href="https://github.com/" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn</a></li>
+      <li><a href="assets/documents/cv.pdf" download>Télécharger mon CV</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap"><div class="orn" aria-hidden="true"></div>
+  <p>Fatou · Portfolio BTS SIO SLAM · Épreuve E5 · Session 2027 · <a href="#accueil">Haut de page ↑</a></p></div>
+</footer>
+
+<!-- ============ FICHES RÉALISATIONS (affichées une par une) ============ -->
+<div class="viewer" id="viewer" aria-label="Fiche de réalisation">
+  <div class="viewer-bar"><div class="wrap bar-in">
+    <a class="back" href="#realisations">← Réalisations</a>
+    <span class="count" id="v-count" aria-live="polite"></span>
+    <span class="pn"><a id="v-prev" href="#fiche-r03" aria-label="Fiche précédente">←</a><a id="v-next" href="#fiche-r02" aria-label="Fiche suivante">→</a></span>
+  </div></div>
+
+  <div class="wrap">
+
+  <!-- ---------- R01 : Fair'pair ---------- -->
+  <article class="fiche" id="fiche-r01" data-num="R01" data-title="Fair'pair" data-skills="C1 C3">
+    <header class="f-head"><span class="f-num" aria-hidden="true">01</span>
+      <div><p class="kicker">R01 · Application web · Septembre 2026 · Formation · Réalisation individuelle</p>
+      <h2 tabindex="-1">Fair'pair</h2>
+      <p class="f-sub">Site de mise en relation entre les réparateurs de vélos et les clients</p></div></header>
+
+    <!-- 4 images : pour en changer une, modifie le nom du fichier dans src, puis adapte alt et légende -->
+    <div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:640px">
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fairpair-1.webp" alt="Espace client Fair'pair : recherche de services avec carte et résultats" width="1400" height="656" loading="lazy"><figcaption>Espace client : recherche d'un service par titre et par ville, avec la carte et la liste des services trouvés.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fairpair-2.webp" alt="Espace client Fair'pair : liste des réservations avec statut et bouton de paiement" width="1400" height="657" loading="lazy"><figcaption>Espace client : suivi des réservations (en cours et archives), avec leur statut et le paiement.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fairpair-3.webp" alt="Espace réparateur Fair'pair : formulaire d'ajout d'un service de réparation" width="1400" height="654" loading="lazy"><figcaption>Espace réparateur : formulaire d'ajout d'un service (titre, tarif, durée, description).</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fairpair-4.webp" alt="Espace réparateur Fair'pair : demandes de réservation en cours" width="1400" height="656" loading="lazy"><figcaption>Espace réparateur : demandes de réservation en cours, avec le bouton « Terminer la réparation ».</figcaption></figure>
+    </div>
+
+    <div class="f-grid">
+      <div class="f-main"><dl class="dl">
+        <dt>Contexte</dt><dd>Projet réalisé dans le cadre de la formation.</dd>
+        <dt>Besoin initial</dt><dd>De plus en plus de clients cherchent à faire réparer leur vélo, mais ils ont du mal à trouver des réparateurs proches de leur domicile ou du lieu de la panne.</dd>
+        <dt>Objectifs</dt><dd>Permettre aux clients de trouver facilement un réparateur de vélo près de chez eux, et aux réparateurs de proposer leurs services et de gérer les demandes.</dd>
+        <dt>Mon rôle</dt><dd>J'ai développé les interfaces des différents utilisateurs, les services et les réservations, et géré à la fois le backend et le frontend du site.</dd>
+        <dt>Fonctionnalités</dt><dd>Espace client : recherche de services par titre et par ville avec une carte, réservation et paiement, suivi des réservations (en cours et archives). Espace réparateur : ajout de services (titre, tarif, durée, description) et traitement des demandes jusqu'à la fin de la réparation. Un profil administrateur complète l'ensemble.</dd>
+        <dt>Difficultés rencontrées</dt><dd>Des difficultés liées à la gestion des accès des différents utilisateurs : client, réparateur et administrateur.</dd>
+        <dt>Solutions apportées</dt><dd>Trois profils d'utilisateurs avec des droits distincts, pour que chacun n'accède qu'à ce qui le concerne.</dd>
+        <dt>Résultats obtenus</dt><dd>Une application utilisable de bout en bout, de la recherche d'un service jusqu'à la fin de la réparation.</dd>
+      </dl></div>
+      <aside class="f-side">
+        <h3>Technologies</h3><ul class="stack"><li>PHP</li><li>MySQL</li><li>HTML / CSS / JS</li></ul>
+        <h3>Compétences mobilisées</h3><ul class="comps">
+          <li data-c="C1"><b>C1</b> Gérer le patrimoine informatique<p>Gestion des accès pour trois profils d'utilisateurs : client, réparateur et administrateur.</p></li>
+          <li data-c="C3"><b>C3</b> Développer la présence en ligne de l'organisation<p>Site web qui exploite des données (services, villes, réservations) : j'ai développé les interfaces, les services et les réservations, côté backend et frontend.</p></li>
+        </ul>
+        <h3>Preuves</h3><ul class="proofs">
+          <li><b>GitHub</b><span><span class="ph">ajoute le lien du dépôt GitHub</span></span></li>
+        </ul>
+      </aside>
+    </div>
+  </article>
+
+  <!-- ---------- R02 : FM Couture ---------- -->
+  <article class="fiche" id="fiche-r02" data-num="R02" data-title="FM Couture" data-skills="C2 C3">
+    <header class="f-head"><span class="f-num" aria-hidden="true">02</span>
+      <div><p class="kicker">R02 · Application web · Octobre 2026 · Stage · En binôme</p>
+      <h2 tabindex="-1">FM Couture</h2>
+      <p class="f-sub">Site de gestion d'un atelier de couture</p></div></header>
+
+    <!-- 4 images : pour en changer une, modifie le nom du fichier dans src, puis adapte alt et légende -->
+    <div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:640px">
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fmcouture-1.webp" alt="FM Couture : page de connexion" width="1400" height="660" loading="lazy"><figcaption>Page de connexion de l'application de gestion d'atelier.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fmcouture-2.webp" alt="FM Couture : tableau de bord de l'atelier" width="1400" height="670" loading="lazy"><figcaption>Tableau de bord : clients, commandes, mesures, chiffre d'affaires et statistiques de l'atelier.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fmcouture-3.webp" alt="FM Couture : liste des employés" width="1400" height="666" loading="lazy"><figcaption>Gestion des employés : liste, ajout d'un employé et export PDF.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/fmcouture-4.webp" alt="FM Couture : liste des achats" width="1400" height="663" loading="lazy"><figcaption>Liste des achats : article, quantité, prix, fournisseur et date.</figcaption></figure>
+    </div>
+
+    <div class="f-grid">
+      <div class="f-main"><dl class="dl">
+        <dt>Contexte</dt><dd>Projet réalisé lors d'un stage, en binôme.</dd>
+        <dt>Besoin initial</dt><dd>Au Mali, de nombreux ateliers de couture ont des difficultés de gestion. Le but est de faciliter leur système de gestion.</dd>
+        <dt>Objectifs</dt><dd>Faciliter la gestion d'un atelier de couture : clients, commandes, mesures, achats, dépenses, factures, stock et employés.</dd>
+        <dt>Mon rôle</dt><dd>J'ai participé au développement du site. J'ai développé les modules achats, dépenses, factures, stock et gestion des employés, et réalisé le diagramme de cas d'utilisation.</dd>
+        <dt>Fonctionnalités</dt><dd>Connexion par compte, tableau de bord (clients, commandes, mesures, chiffre d'affaires, statistiques) et modules de gestion : fournisseurs, fournitures, clients, commandes, mesures, dépenses, achats, factures et employés, avec export PDF.</dd>
+        <dt>Difficultés rencontrées</dt><dd>Des problèmes liés à Composer et à l'utilisation du framework.</dd>
+        <dt>Solutions apportées</dt><dd>Une seule application qui regroupe la gestion commerciale (fournisseurs, clients, commandes, mesures) et la gestion de l'atelier (dépenses, achats, factures, stock, employés).</dd>
+        <dt>Résultats obtenus</dt><dd>Une application de gestion fonctionnelle, avec un tableau de bord et des modules complets.</dd>
+      </dl></div>
+      <aside class="f-side">
+        <h3>Technologies</h3><ul class="stack"><li>PHP</li><li>Laravel</li><li>Intégration d'un template</li><li>MySQL</li><li>GitHub</li></ul>
+        <h3>Compétences mobilisées</h3><ul class="comps">
+          <li data-c="C2"><b>C2</b> Répondre aux incidents et aux demandes d'assistance et d'évolution<p>À partir du besoin exprimé (faciliter la gestion de l'atelier), j'ai développé de nouveaux modules sur l'application (achats, dépenses, factures, stock, employés) et résolu des problèmes liés à Composer et au framework.</p></li>
+          <li data-c="C3"><b>C3</b> Développer la présence en ligne de l'organisation<p>Application qui exploite les données de l'atelier (clients, commandes, mesures, achats, employés) et les présente dans un tableau de bord.</p></li>
+        </ul>
+        <h3>Preuves</h3><ul class="proofs">
+          <li><b>GitHub</b><span><span class="ph">ajoute le lien du dépôt GitHub</span></span></li>
+          <li><b>Document</b><span>Diagramme de cas d'utilisation <span class="ph">[à déposer dans assets/documents]</span></span></li>
+        </ul>
+      </aside>
+    </div>
+  </article>
+
+  <!-- ---------- R03 : Multistreaming ---------- -->
+  <article class="fiche" id="fiche-r03" data-num="R03" data-title="Multistreaming" data-skills="C1 C2 C3">
+    <header class="f-head"><span class="f-num" aria-hidden="true">03</span>
+      <div><p class="kicker">R03 · Application web · En cours · <span class="ph">[période]</span> · <span class="ph">[école / stage]</span> · En binôme</p>
+      <h2 tabindex="-1">Multistreaming</h2>
+      <p class="f-sub">Site de multistreaming : publication et live</p></div></header>
+
+    <!-- 4 images : pour en changer une, modifie le nom du fichier dans src, puis adapte alt et légende -->
+    <div class="gallery" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:640px">
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/multistreaming-1.webp" alt="Multistreaming : comptes de réseaux sociaux connectés" width="1400" height="593" loading="lazy"><figcaption>Mes réseaux sociaux : comptes connectés (LinkedIn, Twitch, YouTube, TikTok).</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/multistreaming-2.webp" alt="Multistreaming : formulaire de création d'une publication" width="1228" height="781" loading="lazy"><figcaption>Création d'une publication : photo ou vidéo, description et hashtags.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/multistreaming-3.webp" alt="Multistreaming : choix des comptes et du moment de publication" width="1400" height="609" loading="lazy"><figcaption>Choix des comptes de publication et du moment de la publication.</figcaption></figure>
+      <figure style="margin:0"><img style="display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:top left;cursor:zoom-in" src="assets/images/multistreaming-4.webp" alt="Multistreaming : autorisations d'envoi et enregistrement" width="1400" height="583" loading="lazy"><figcaption>Autorisations d'envoi par plateforme et enregistrement de la publication.</figcaption></figure>
+    </div>
+
+    <div class="f-grid">
+      <div class="f-main"><dl class="dl">
+        <dt>Contexte</dt><dd>Beaucoup de personnes utilisent plusieurs réseaux sociaux pour partager leur contenu, ce qui demande beaucoup de temps pour publier sur chacun individuellement. Pour faciliter cela, nous avons décidé de développer une solution de multistreaming. Projet réalisé en binôme.</dd>
+        <dt>Besoin initial</dt><dd>Développer une solution permettant de publier ou de diffuser en direct sur plusieurs réseaux sociaux en même temps.</dd>
+        <dt>Objectifs</dt><dd>Permettre à un utilisateur de publier un contenu, ou de diffuser en direct, sur plusieurs réseaux sociaux en une seule fois.</dd>
+        <dt>Mon rôle</dt><dd>J'ai participé à la conception de la base de données, développé l'authentification, intégré les API, géré l'authentification chiffrée avec OAuth 2.0 et le module de publication simultanée.</dd>
+        <dt>Fonctionnalités</dt><dd>Connexion de comptes LinkedIn, Twitch, YouTube et TikTok ; création d'une publication (photo ou vidéo, description, hashtags) ; choix des comptes et du moment de publication ; autorisation d'envoi par plateforme avant l'enregistrement.</dd>
+        <dt>Difficultés rencontrées</dt><dd>La gestion des accès, différents d'une API à l'autre.</dd>
+        <dt>Solutions apportées</dt><dd>Une connexion aux plateformes par OAuth 2.0 avec authentification chiffrée, passage d'un url localhost à https.</dd>
+        <dt>Résultats obtenus</dt><dd>Projet en cours : la connexion des comptes, la création d'une publication et les autorisations d'envoi sont en place (voir les captures).</dd>
+      </dl></div>
+      <aside class="f-side">
+        <h3>Technologies</h3><ul class="stack"><li>PHP</li><li>Symfony</li><li>MySQL</li><li>Doctrine</li><li>OAuth 2.0</li><li>API</li><li>GitHub</li></ul>
+        <h3>Compétences mobilisées</h3><ul class="comps">
+          <li data-c="C1"><b>C1</b> Gérer le patrimoine informatique<p>Authentification chiffrée avec OAuth 2.0 et gestion des accès aux API de LinkedIn, YouTube, TikTok et Twitch.</p></li>
+          <li data-c="C2"><b>C2</b> Répondre aux incidents et aux demandes d'assistance et d'évolution<p>J'ai traité les problèmes d'accès propres à chaque API : l'authentification et les autorisations diffèrent d'une plateforme à l'autre.</p></li>
+          <li data-c="C3"><b>C3</b> Développer la présence en ligne de l'organisation<p>Module de publication simultanée sur plusieurs réseaux sociaux, avec l'autorisation de l'utilisateur avant chaque envoi : valorisation de l'image sur les médias numériques.</p></li>
+        </ul>
+        <h3>Preuves</h3><ul class="proofs">
+          <li><b>GitHub</b><span><span class="ph">ajoute le lien du dépôt GitHub</span></span></li>
+        </ul>
+      </aside>
+    </div>
+  </article>
+
+  </div>
+</div>
+
+
+<dialog id="lb" aria-label="Capture agrandie">
+  <img alt="">
+  <p id="lb-cap"></p>
+  <div class="lb-bar">
+    <button type="button" id="lb-prev" aria-label="Image précédente">←</button>
+    <button type="button" id="lb-next" aria-label="Image suivante">→</button>
+    <form method="dialog"><button aria-label="Fermer">Fermer</button></form>
+  </div>
+</dialog>
+
+<script src="js/script.js"></script>
+</body>
+</html>
