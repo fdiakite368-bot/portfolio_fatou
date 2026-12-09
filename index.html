@@ -8,34 +8,7 @@
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 <style>
-/* ===== Fiche de synthèse : aperçu « feuille » + grande fenêtre ===== */
-.syn-prev{margin:22px 0 0;padding-top:6px}
-.syn-stack{position:relative;display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;font:inherit;color:inherit}
-/* pages empilées derrière */
-.syn-stack::before,.syn-stack::after{content:"";position:absolute;inset:0;border-radius:8px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.08);transition:transform .35s ease}
-.syn-stack::before{transform:rotate(-4deg) translate(-4px,4px);opacity:.75}
-.syn-stack::after{transform:rotate(2.5deg) translate(3px,3px);opacity:.9}
-[data-theme="dark"] .syn-stack::before,[data-theme="dark"] .syn-stack::after{background:#e9e9ec}
-.syn-paper{position:relative;z-index:1;display:block;aspect-ratio:4/5;overflow:hidden;border-radius:8px;background:#fff;
-  box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 30px -8px rgba(0,0,0,.25);transition:transform .35s ease,box-shadow .35s ease}
-.syn-paper iframe{position:absolute;top:-8px;left:-14px;width:calc(100% + 28px);aspect-ratio:1/1.414;border:0;pointer-events:none;background:#fff}
-/* fondu en bas pour suggérer la suite */
-.syn-paper::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff 92%);pointer-events:none}
-.syn-badge{position:absolute;z-index:2;top:12px;left:12px;padding:3px 9px;border-radius:999px;background:#c0392b;color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.08em}
-.syn-zoom{position:absolute;z-index:2;left:50%;bottom:18px;display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;
-  background:rgba(20,20,24,.88);color:#fff;font-size:.85rem;font-weight:600;white-space:nowrap;transform:translate(-50%,6px);opacity:.92;transition:transform .3s ease,opacity .3s ease}
-.syn-zoom svg{width:16px;height:16px}
-.syn-stack:hover .syn-paper,.syn-stack:focus-visible .syn-paper{transform:translateY(-6px);box-shadow:0 2px 4px rgba(0,0,0,.06),0 22px 44px -10px rgba(0,0,0,.35)}
-.syn-stack:hover::before{transform:rotate(-7deg) translate(-10px,6px)}
-.syn-stack:hover::after{transform:rotate(5deg) translate(9px,4px)}
-.syn-stack:hover .syn-zoom,.syn-stack:focus-visible .syn-zoom{transform:translate(-50%,0);opacity:1}
-.syn-stack:focus-visible{outline:none}
-.syn-stack:focus-visible .syn-paper{outline:3px solid currentColor;outline-offset:4px}
-.syn-prev figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-top:16px;font-size:.85rem}
-.syn-prev figcaption b{font-weight:600}
-.syn-prev figcaption span{opacity:.65}
-@media (prefers-reduced-motion:reduce){.syn-stack *,.syn-stack::before,.syn-stack::after{transition:none!important}}
-
+/* ===== Fiche de synthèse : grande fenêtre ===== */
 /* ===== Grande fenêtre ===== */
 #syn{width:min(1000px,94vw);height:94vh;max-width:none;max-height:none;margin:auto;padding:0;border:0;border-radius:16px;overflow:hidden;
   background:#fff;color:#1a1a1a;box-shadow:0 30px 80px rgba(0,0,0,.45)}
@@ -100,6 +73,7 @@
       <div class="cta">
         <a class="btn" href="#realisations">Voir mes réalisations</a>
         <a class="btn ghost" href="assets/documents/cv.pdf" download>Télécharger mon CV</a>
+        <a class="btn ghost" href="assets/documents/FICHE.pdf" target="_blank" rel="noopener noreferrer" data-synthese>Voir ma fiche de synthèse</a>
       </div>
     </div>
     <aside class="idcard" aria-label="Informations générales">
@@ -108,17 +82,6 @@
         <div><dt>Formation</dt><dd>BTS SIO · option SLAM</dd></div>
         <div><dt>Établissement</dt><dd>Ingetis, Paris</dd></div>
       </dl>
-      <!-- Fiche de synthèse affichée directement ; un clic l'agrandit -->
-      <figure class="syn-prev">
-        <button type="button" class="syn-stack" data-synthese aria-label="Agrandir la fiche de synthèse">
-          <span class="syn-paper">
-            <iframe src="assets/documents/FICHE.pdf#toolbar=0&amp;navpanes=0&amp;scrollbar=0&amp;view=FitH" title="Aperçu de la fiche de synthèse" tabindex="-1" aria-hidden="true" loading="lazy"></iframe>
-            <span class="syn-badge">PDF</span>
-            <span class="syn-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg>Agrandir la fiche</span>
-          </span>
-        </button>
-        <figcaption><b>Fiche de synthèse</b><span>Épreuve E5</span></figcaption>
-      </figure>
     </aside>
   </div>
   <div class="wrap">
