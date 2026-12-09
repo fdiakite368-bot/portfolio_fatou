@@ -9,7 +9,6 @@
 <link rel="stylesheet" href="css/style.css">
 <style>
 /* ===== Fiche de synthèse : grande fenêtre ===== */
-/* ===== Grande fenêtre ===== */
 #syn{width:min(1000px,94vw);height:94vh;max-width:none;max-height:none;margin:auto;padding:0;border:0;border-radius:16px;overflow:hidden;
   background:#fff;color:#1a1a1a;box-shadow:0 30px 80px rgba(0,0,0,.45)}
 [data-theme="dark"] #syn{background:#1c1c1f;color:#eee}
@@ -73,7 +72,7 @@
       <div class="cta">
         <a class="btn" href="#realisations">Voir mes réalisations</a>
         <a class="btn ghost" href="assets/documents/cv.pdf" download>Télécharger mon CV</a>
-        <a class="btn ghost" href="assets/documents/FICHE.pdf" target="_blank" rel="noopener noreferrer" data-synthese>Voir ma fiche de synthèse</a>
+        <a class="btn ghost" href="assets/documents/FICHE.pdf" target="_blank" rel="noopener noreferrer" data-synthese>voir ma fiche de synthèse </a>
       </div>
     </div>
     <aside class="idcard" aria-label="Informations générales">
@@ -437,26 +436,5 @@
 </dialog>
 
 <script src="js/script.js"></script>
-<script>
-(function () {
-  var dlg = document.getElementById('syn'), frame = document.getElementById('syn-frame');
-  if (!dlg || typeof dlg.showModal !== 'function') return; // vieux navigateur : le lien ouvre le PDF
-  // Sur téléphone, les PDF s'affichent mal dans une page : on garde l'ouverture normale
-  var small = matchMedia('(max-width: 640px)');
-  document.querySelectorAll('[data-synthese]').forEach(function (el) {
-    el.addEventListener('click', function (e) {
-      if (small.matches) {
-        if (el.tagName === 'BUTTON') window.open('assets/documents/FICHE.pdf', '_blank', 'noopener');
-        return;
-      }
-      e.preventDefault();
-      if (!frame.src) frame.src = frame.dataset.src; // charge le PDF au premier clic seulement
-      dlg.showModal();
-    });
-  });
-  // Clic à côté de la fiche = fermer
-  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
-})();
-</script>
 </body>
 </html>
